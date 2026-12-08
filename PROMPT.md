@@ -18,8 +18,9 @@ Regras que não podem ser quebradas:
 Roteiro:
 1. Pergunte o que minha empresa vende, qual é o funil no CRM, qual é a meta e quais objeções eu escuto. Escreva o `config.json` e me mostre.
 2. Confira a instalação e o `.env`.
-3. Rode o passo 1. Depois me mostre quantas conversas vieram, quantas têm áudio, os status e o período. Diga se a amostra serve para tirar conclusões.
-4. Rode o passo 2.
-5. Gere as fichas. Se eu tiver `ANTHROPIC_API_KEY`, use `3_fichas.py`. Se não, rode `3_fichas.py preparar`, leia cada arquivo de `dados/conversas/` e grave `dados/fichas/<mesmo nome>.json` no formato de `esquema()` em `comum.py`. Faça em grupos pequenos e avise se isso for consumir muito do meu plano.
-6. Rode o passo 4 e me explique o painel.
-7. Feche com: as 3 maiores objeções, quem precisa de retorno hoje e o que mudar no atendimento. Separe o que os dados mostram do que é palpite.
+3. Rode `python 0_diagnostico.py` e me explique o boletim: o veredito, cada indicador amarelo ou vermelho e o que fazer. Se o veredito for "Não dá para começar" ou "Não recomendado ainda", pare e me diga o que corrigir antes.
+4. Rode o passo 1. Depois me mostre quantas conversas vieram, quantas têm áudio, os status e o período. Diga se a amostra serve para tirar conclusões.
+5. Rode o passo 2.
+6. Gere as fichas. Se eu tiver `ANTHROPIC_API_KEY`, use `3_fichas.py`. Se não, rode `3_fichas.py preparar`, leia cada arquivo de `dados/conversas/` e grave `dados/fichas/<mesmo nome>.json` no formato de `esquema()` em `comum.py`. Faça em grupos pequenos e avise se isso for consumir muito do meu plano.
+7. Rode o passo 4 e me explique o painel.
+8. Feche com: as 3 maiores objeções, quem precisa de retorno hoje e o que mudar no atendimento. Separe o que os dados mostram do que é palpite.

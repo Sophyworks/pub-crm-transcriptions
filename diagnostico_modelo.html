@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diagnóstico de viabilidade do CRM</title>
+<meta name="claude:search" content="Boletim padronizado de viabilidade de uma conta de CRM para análise de conversas de venda: acessos, volume, resultados registrados, conversas e áudios, cada indicador com faixa verde, amarela ou vermelha e o que fazer. Sem dados pessoais.">
+<style>
+/* layout: veredito, acessos, tabela de indicadores com faixa e ação */
+:root{--bg:#f5f6f4;--card:#fff;--ink:#1d2420;--mut:#5f6b64;--line:#dce1dd;--ok:#1f7a4d;--at:#9a6400;--cr:#b3261e}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#121614;--card:#1a201d;--ink:#e7ede9;--mut:#98a69e;--line:#2c3631;--ok:#5fcf95;--at:#f0b64e;--cr:#f08a80}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#121614;--card:#1a201d;--ink:#e7ede9;--mut:#98a69e;--line:#2c3631;--ok:#5fcf95;--at:#f0b64e;--cr:#f08a80}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 60px;display:flex;flex-direction:column;gap:18px}
+h1{margin:0;font-size:24px}h2{margin:0 0 8px;font-size:17px}.mut{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.veredito{font-size:19px;font-weight:650}
+.tabela{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.st{white-space:nowrap;font-weight:600}.ok{color:var(--ok)}.atenção{color:var(--at)}.crítico{color:var(--cr)}.info{color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid var(--line);border-radius:99px;padding:2px 10px;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Diagnóstico de viabilidade do CRM</h1><p class="mut" id="sub"></p></header>
+<section class="card"><p class="veredito" id="veredito"></p><div class="chips" id="acessos"></div></section>
+<section><h2>Indicadores</h2><p class="mut">Mesmas faixas para qualquer conta. "Maduros" são leads com mais tempo que o prazo da meta.</p>
+<div class="tabela"><table><thead><tr><th>Situação</th><th>Indicador</th><th>Valor</th><th>Faixa verde</th><th>O que fazer</th></tr></thead><tbody id="linhas"></tbody></table></div></section>
+<section class="card"><h2>Contexto</h2><div class="chips" id="ctx"></div></section>
+</main>
+<script>
+const D=__DADOS__;
+const $=id=>document.getElementById(id);
+const el=(tag,txt,cls)=>{const e=document.createElement(tag);e.textContent=txt??"";if(cls)e.className=cls;return e};
+const ICONE={ok:"✓ ok","atenção":"! atenção","crítico":"✕ crítico",info:"· info"};
+$("sub").textContent=`Funil: ${D.funis.join(", ")} · gerado em ${D.gerado_em}`;
+$("veredito").textContent=D.veredito;
+for(const [k,v] of Object.entries(D.acessos))$("acessos").append(el("span",`${v?"✓":"✕"} ${k}`,v?"ok":"crítico"));
+for(const i of D.indicadores){
+  const tr=document.createElement("tr");
+  tr.append(el("td",ICONE[i.status],"st "+i.status),el("td",i.nome),el("td",i.valor==null?"sem dado":`${i.valor}${i.unidade==="%"?"%":" "+i.unidade}`,"n"),
+    el("td",i.faixa?`${i.maior_melhor?"≥":"≤"} ${i.faixa[0]}${i.unidade==="%"?"%":""}`:"—","n"),el("td",i.status==="ok"||i.status==="info"?"":i.acao));
+  $("linhas").append(tr);
+}
+const c=D.contexto;
+[["Oportunidades no funil",c.oportunidades_no_funil],["Maduras",c.maduras],["Conversas na amostra",c.amostra_conversas],["Áudios testados",c.audios_testados],["Usuários",c.usuarios],
+ ...Object.entries(c.status).map(([k,v])=>["Maduras "+k,v]),...Object.entries(c.canais).map(([k,v])=>[k.replace("TYPE_","").toLowerCase(),v+" msgs"])]
+ .forEach(([k,v])=>$("ctx").append(el("span",`${k}: ${v}`)));
+</script>
+</body>
+</html>

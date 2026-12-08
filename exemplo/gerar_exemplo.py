@@ -40,7 +40,7 @@ for n in range(1, 81):
         "tipo_cliente": random.choice(["mercado", "loja de bairro", "bar e restaurante", "revendedor"]),
         "etapas": {e: {"alcancada": i < alcance, "data": "", "evidencia": ""} for i, e in enumerate(ids)},
         "objecao": {"categoria": obj["id"], "subtema": sub, "pergunta_do_cliente": pergunta, "resposta_dada": dada, "resposta_sugerida": sugerida},
-        "proximo_passo_com_data": random.random() < (0.7 if comprou else 0.15),
+        "proximo_passo": random.choices(["confirmado", "proposto", "nenhum"], weights=[5, 3, 2] if comprou else [1, 3, 10])[0],
         "proxima_acao": "Marcar a reposição." if comprou else sugerida,
         "acerto": "Respondeu no mesmo dia.", "erro": "" if comprou else "Não marcou o próximo passo.",
         "resumo": "Exemplo inventado para demonstrar o painel."}})

@@ -11,7 +11,8 @@ Feito para distribuidores, revendedores e quem vende no dia a dia pelo WhatsApp.
 - **Números:** quantos receberam preço, quantos compraram, quantos compraram de novo.
 - **Mapa de objeções:** "já tenho fornecedor", "agora não", "o frete não compensa", com percentuais.
 - **Pergunta e resposta:** o que o cliente disse, o que seu time respondeu e como responder melhor.
-- **Filtros e agrupamentos:** por objeção, vendedor, tipo de cliente ou passo do funil.
+- **Gráfico por segmento:** toque em um segmento para ver os tipos de cliente dentro dele.
+- **Filtros fixos no topo** e agrupamento por objeção, vendedor, segmento ou passo do funil.
 - **Próxima ação de cada cliente**, em cartões ou tabela.
 
 ## Veja antes de instalar
@@ -28,6 +29,7 @@ Abra a pasta do projeto no [Claude Code](https://claude.com/claude-code) e cole 
 |---|---|---|
 | Preparar | `python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt` | Instala o necessário |
 | Configurar | `cp .env.exemplo .env` e `cp config.exemplo.json config.json` | Suas chaves e o seu negócio |
+| 0. Checar | `python 0_diagnostico.py` | Boletim de viabilidade da sua conta (só leitura, ~2 min) |
 | 1. Baixar | `python 1_exportar.py` | Copia conversas e áudios do CRM (só leitura) |
 | 2. Ouvir | `python 2_transcrever.py` | Áudio vira texto no seu computador |
 | 3. Entender | `python 3_fichas.py enviar` e depois `coletar` | A IA preenche uma ficha por conversa |
@@ -35,7 +37,9 @@ Abra a pasta do projeto no [Claude Code](https://claude.com/claude-code) e cole 
 
 No `config.json` você escreve o que sua empresa vende, o nome do seu funil, sua meta e as objeções do seu mercado.
 
-**Custos:** os passos 1, 2 e 4 não têm cobrança por uso. O passo 3 usa a API da Anthropic (cobrada por uso) ou o seu plano do Claude Code.
+**Passo 0, o diagnóstico:** antes de baixar tudo, ele confere 11 indicadores com as mesmas faixas para qualquer conta (além dos acessos): volume de leads, resultados registrados, vendas, motivo de perda, responsável, duplicatas, conversas, respostas, áudios presentes e áudios que ainda abrem. Cada indicador sai em verde, amarelo ou vermelho com o que fazer, e no fim vem um veredito. O boletim (`dados/diagnostico.html`) tem só contagens, sem dados pessoais. As faixas são uma primeira proposta; ajuste em `INDICADORES` no `0_diagnostico.py`.
+
+**Custos:** os passos 0, 1, 2 e 4 não têm cobrança por uso. O passo 3 usa a API da Anthropic (cobrada por uso) ou o seu plano do Claude Code.
 
 ## Antes de acreditar nos números
 

@@ -45,7 +45,7 @@
     "resposta_dada": "Insistiu para fechar hoje.",
     "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "proposto",
    "proxima_acao": "Ofereça pedido pequeno ou prazo.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -98,7 +98,7 @@
     "resposta_dada": "Condicionou a um pedido.",
     "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -151,7 +151,7 @@
     "resposta_dada": "Falou mal do concorrente.",
     "resposta_sugerida": "Entre com um item complementar."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Entre com um item complementar.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -204,7 +204,7 @@
     "resposta_dada": "Aguardou.",
     "resposta_sugerida": "Peça para falar os três juntos."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Peça para falar os três juntos.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -257,7 +257,7 @@
     "resposta_dada": "Insistiu para fechar hoje.",
     "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Ofereça pedido pequeno ou prazo.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -310,7 +310,7 @@
     "resposta_dada": "Disse que ficava à disposição.",
     "resposta_sugerida": "Marque dia e hora no mês que vem."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Marque dia e hora no mês que vem.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -363,7 +363,7 @@
     "resposta_dada": "Falou mal do concorrente.",
     "resposta_sugerida": "Entre com um item complementar."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Entre com um item complementar.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -416,7 +416,7 @@
     "resposta_dada": "Enviou o catálogo inteiro.",
     "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -469,7 +469,7 @@
     "resposta_dada": "Respondeu: tudo bem.",
     "resposta_sugerida": "Pergunte quando e anote."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Pergunte quando e anote.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -522,7 +522,7 @@
     "resposta_dada": "Enviou o catálogo inteiro.",
     "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "proposto",
    "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -575,7 +575,7 @@
     "resposta_dada": "Condicionou a um pedido.",
     "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -628,7 +628,7 @@
     "resposta_dada": "Enviou o catálogo inteiro.",
     "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -681,7 +681,7 @@
     "resposta_dada": "Pediu uma ligação antes.",
     "resposta_sugerida": "Envie a tabela hoje."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Envie a tabela hoje.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -734,7 +734,7 @@
     "resposta_dada": "Disse que o produto é de qualidade.",
     "resposta_sugerida": "Monte o preço de revenda junto, com o markup do bairro."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Monte o preço de revenda junto, com o markup do bairro.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -787,7 +787,7 @@
     "resposta_dada": "",
     "resposta_sugerida": "Siga o próximo passo combinado."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Marcar a reposição.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "",
@@ -840,7 +840,7 @@
     "resposta_dada": "Retomou meses depois.",
     "resposta_sugerida": "Defina o dono e a data do retorno."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Defina o dono e a data do retorno.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -893,7 +893,7 @@
     "resposta_dada": "Prometeu tentar antes.",
     "resposta_sugerida": "Informe o prazo real e combine retirada."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Informe o prazo real e combine retirada.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -946,7 +946,7 @@
     "resposta_dada": "",
     "resposta_sugerida": "Siga o próximo passo combinado."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Marcar a reposição.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "",
@@ -999,7 +999,7 @@
     "resposta_dada": "Insistiu para fechar hoje.",
     "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Ofereça pedido pequeno ou prazo.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1052,7 +1052,7 @@
     "resposta_dada": "",
     "resposta_sugerida": "Siga o próximo passo combinado."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Marcar a reposição.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "",
@@ -1105,7 +1105,7 @@
     "resposta_dada": "Aguardou.",
     "resposta_sugerida": "Peça para falar os três juntos."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "proposto",
    "proxima_acao": "Peça para falar os três juntos.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1158,7 +1158,7 @@
     "resposta_dada": "Mandou um bom dia.",
     "resposta_sugerida": "Tente outro canal ou outro horário."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Tente outro canal ou outro horário.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1211,7 +1211,7 @@
     "resposta_dada": "Explicou a regra da empresa.",
     "resposta_sugerida": "Ofereça um primeiro pedido menor, com retirada."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Ofereça um primeiro pedido menor, com retirada.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1264,7 +1264,7 @@
     "resposta_dada": "Retomou meses depois.",
     "resposta_sugerida": "Defina o dono e a data do retorno."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Defina o dono e a data do retorno.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1317,7 +1317,7 @@
     "resposta_dada": "Disse que ficava à disposição.",
     "resposta_sugerida": "Marque dia e hora no mês que vem."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "proposto",
    "proxima_acao": "Marque dia e hora no mês que vem.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1370,7 +1370,7 @@
     "resposta_dada": "Encerrou a conversa.",
     "resposta_sugerida": "Marque retorno para o fim do acordo."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Marque retorno para o fim do acordo.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1423,7 +1423,7 @@
     "resposta_dada": "Perguntou se tinha analisado.",
     "resposta_sugerida": "Faça uma pergunta de sim ou não sobre um item."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Faça uma pergunta de sim ou não sobre um item.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1476,7 +1476,7 @@
     "resposta_dada": "Pediu uma ligação antes.",
     "resposta_sugerida": "Envie a tabela hoje."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Envie a tabela hoje.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1529,7 +1529,7 @@
     "resposta_dada": "Retomou meses depois.",
     "resposta_sugerida": "Defina o dono e a data do retorno."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "proposto",
    "proxima_acao": "Defina o dono e a data do retorno.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1582,7 +1582,7 @@
     "resposta_dada": "Manteve o frete.",
     "resposta_sugerida": "Componha um pedido que dilua o frete."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Componha um pedido que dilua o frete.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1635,7 +1635,7 @@
     "resposta_dada": "Condicionou a um pedido.",
     "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1688,7 +1688,7 @@
     "resposta_dada": "Encerrou a conversa.",
     "resposta_sugerida": "Marque retorno para o fim do acordo."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Marque retorno para o fim do acordo.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1741,7 +1741,7 @@
     "resposta_dada": "Mandou o catálogo para o balcão.",
     "resposta_sugerida": "Peça o contato de compras."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Peça o contato de compras.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1794,7 +1794,7 @@
     "resposta_dada": "Aguardou.",
     "resposta_sugerida": "Peça para falar os três juntos."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "proposto",
    "proxima_acao": "Peça para falar os três juntos.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1847,7 +1847,7 @@
     "resposta_dada": "Enviou a tabela de novo.",
     "resposta_sugerida": "Mostre a diferença por unidade vendida e proponha uma caixa para testar."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "proposto",
    "proxima_acao": "Mostre a diferença por unidade vendida e proponha uma caixa para testar.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1900,7 +1900,7 @@
     "resposta_dada": "Enviou o catálogo inteiro.",
     "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -1953,7 +1953,7 @@
     "resposta_dada": "Aguardou.",
     "resposta_sugerida": "Peça para falar os três juntos."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "proposto",
    "proxima_acao": "Peça para falar os três juntos.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2006,7 +2006,7 @@
     "resposta_dada": "Explicou a regra da empresa.",
     "resposta_sugerida": "Ofereça um primeiro pedido menor, com retirada."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Ofereça um primeiro pedido menor, com retirada.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2059,7 +2059,7 @@
     "resposta_dada": "Encerrou a conversa.",
     "resposta_sugerida": "Marque retorno para o fim do acordo."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Marque retorno para o fim do acordo.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2112,7 +2112,7 @@
     "resposta_dada": "Condicionou a um pedido.",
     "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2165,7 +2165,7 @@
     "resposta_dada": "Falou mal do concorrente.",
     "resposta_sugerida": "Entre com um item complementar."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Entre com um item complementar.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2218,7 +2218,7 @@
     "resposta_dada": "Pediu uma ligação antes.",
     "resposta_sugerida": "Envie a tabela hoje."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Envie a tabela hoje.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2271,7 +2271,7 @@
     "resposta_dada": "Disse que ficava à disposição.",
     "resposta_sugerida": "Marque dia e hora no mês que vem."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Marque dia e hora no mês que vem.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2324,7 +2324,7 @@
     "resposta_dada": "",
     "resposta_sugerida": "Siga o próximo passo combinado."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Marcar a reposição.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "",
@@ -2377,7 +2377,7 @@
     "resposta_dada": "Mandou o catálogo para o balcão.",
     "resposta_sugerida": "Peça o contato de compras."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Peça o contato de compras.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2430,7 +2430,7 @@
     "resposta_dada": "Enviou o catálogo inteiro.",
     "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2483,7 +2483,7 @@
     "resposta_dada": "",
     "resposta_sugerida": "Siga o próximo passo combinado."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "proposto",
    "proxima_acao": "Marcar a reposição.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "",
@@ -2536,7 +2536,7 @@
     "resposta_dada": "Pediu uma ligação antes.",
     "resposta_sugerida": "Envie a tabela hoje."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Envie a tabela hoje.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2589,7 +2589,7 @@
     "resposta_dada": "Insistiu para fechar hoje.",
     "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Ofereça pedido pequeno ou prazo.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2642,7 +2642,7 @@
     "resposta_dada": "Pediu uma ligação antes.",
     "resposta_sugerida": "Envie a tabela hoje."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "proposto",
    "proxima_acao": "Envie a tabela hoje.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2695,7 +2695,7 @@
     "resposta_dada": "Encerrou a conversa.",
     "resposta_sugerida": "Marque retorno para o fim do acordo."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Marque retorno para o fim do acordo.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2748,7 +2748,7 @@
     "resposta_dada": "",
     "resposta_sugerida": "Siga o próximo passo combinado."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "proposto",
    "proxima_acao": "Marcar a reposição.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "",
@@ -2801,7 +2801,7 @@
     "resposta_dada": "Pediu uma ligação antes.",
     "resposta_sugerida": "Envie a tabela hoje."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Envie a tabela hoje.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2854,7 +2854,7 @@
     "resposta_dada": "",
     "resposta_sugerida": "Siga o próximo passo combinado."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Marcar a reposição.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "",
@@ -2907,7 +2907,7 @@
     "resposta_dada": "Condicionou a um pedido.",
     "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -2960,7 +2960,7 @@
     "resposta_dada": "Prometeu tentar antes.",
     "resposta_sugerida": "Informe o prazo real e combine retirada."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "proposto",
    "proxima_acao": "Informe o prazo real e combine retirada.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3013,7 +3013,7 @@
     "resposta_dada": "",
     "resposta_sugerida": "Siga o próximo passo combinado."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Marcar a reposição.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "",
@@ -3066,7 +3066,7 @@
     "resposta_dada": "Aguardou.",
     "resposta_sugerida": "Peça para falar os três juntos."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Peça para falar os três juntos.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3119,7 +3119,7 @@
     "resposta_dada": "Perguntou se tinha analisado.",
     "resposta_sugerida": "Faça uma pergunta de sim ou não sobre um item."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "proposto",
    "proxima_acao": "Faça uma pergunta de sim ou não sobre um item.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3172,7 +3172,7 @@
     "resposta_dada": "Enviou o catálogo inteiro.",
     "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3225,7 +3225,7 @@
     "resposta_dada": "Pediu desculpa.",
     "resposta_sugerida": "Dê uma data confirmada e resolva a entrega hoje."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Dê uma data confirmada e resolva a entrega hoje.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3278,7 +3278,7 @@
     "resposta_dada": "Falou mal do concorrente.",
     "resposta_sugerida": "Entre com um item complementar."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Entre com um item complementar.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3331,7 +3331,7 @@
     "resposta_dada": "Prometeu tentar antes.",
     "resposta_sugerida": "Informe o prazo real e combine retirada."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Informe o prazo real e combine retirada.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3384,7 +3384,7 @@
     "resposta_dada": "Retomou meses depois.",
     "resposta_sugerida": "Defina o dono e a data do retorno."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Defina o dono e a data do retorno.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3437,7 +3437,7 @@
     "resposta_dada": "Perguntou se tinha analisado.",
     "resposta_sugerida": "Faça uma pergunta de sim ou não sobre um item."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Faça uma pergunta de sim ou não sobre um item.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3490,7 +3490,7 @@
     "resposta_dada": "Falou mal do concorrente.",
     "resposta_sugerida": "Entre com um item complementar."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Entre com um item complementar.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3543,7 +3543,7 @@
     "resposta_dada": "Enviou o catálogo inteiro.",
     "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3596,7 +3596,7 @@
     "resposta_dada": "Falou mal do concorrente.",
     "resposta_sugerida": "Entre com um item complementar."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "proposto",
    "proxima_acao": "Entre com um item complementar.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3649,7 +3649,7 @@
     "resposta_dada": "",
     "resposta_sugerida": "Siga o próximo passo combinado."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Marcar a reposição.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "",
@@ -3702,7 +3702,7 @@
     "resposta_dada": "Insistiu para fechar hoje.",
     "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Ofereça pedido pequeno ou prazo.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3755,7 +3755,7 @@
     "resposta_dada": "Disse que o produto é de qualidade.",
     "resposta_sugerida": "Monte o preço de revenda junto, com o markup do bairro."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Monte o preço de revenda junto, com o markup do bairro.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3808,7 +3808,7 @@
     "resposta_dada": "Pediu uma ligação antes.",
     "resposta_sugerida": "Envie a tabela hoje."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Envie a tabela hoje.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3861,7 +3861,7 @@
     "resposta_dada": "Mandou um bom dia.",
     "resposta_sugerida": "Tente outro canal ou outro horário."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Tente outro canal ou outro horário.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3914,7 +3914,7 @@
     "resposta_dada": "Insistiu para fechar hoje.",
     "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Ofereça pedido pequeno ou prazo.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -3967,7 +3967,7 @@
     "resposta_dada": "Manteve o frete.",
     "resposta_sugerida": "Componha um pedido que dilua o frete."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "proposto",
    "proxima_acao": "Componha um pedido que dilua o frete.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -4020,7 +4020,7 @@
     "resposta_dada": "Pediu desculpa.",
     "resposta_sugerida": "Dê uma data confirmada e resolva a entrega hoje."
    },
-   "proximo_passo_com_data": true,
+   "proximo_passo": "confirmado",
    "proxima_acao": "Dê uma data confirmada e resolva a entrega hoje.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -4073,7 +4073,7 @@
     "resposta_dada": "Manteve o frete.",
     "resposta_sugerida": "Componha um pedido que dilua o frete."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Componha um pedido que dilua o frete.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -4126,7 +4126,7 @@
     "resposta_dada": "Condicionou a um pedido.",
     "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "proposto",
    "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -4179,7 +4179,7 @@
     "resposta_dada": "Enviou o catálogo inteiro.",
     "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "proposto",
    "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",
@@ -4232,7 +4232,7 @@
     "resposta_dada": "Aguardou.",
     "resposta_sugerida": "Peça para falar os três juntos."
    },
-   "proximo_passo_com_data": false,
+   "proximo_passo": "nenhum",
    "proxima_acao": "Peça para falar os três juntos.",
    "acerto": "Respondeu no mesmo dia.",
    "erro": "Não marcou o próximo passo.",

@@ -23,6 +23,7 @@ def instrucoes(cfg: dict) -> str:
             f"Etapas (marque so com evidencia na conversa):\n{etapas}\n\n"
             f"Objecoes (escolha a UMA que mais travou; reaproveite os subtemas, crie outro so se nenhum servir):\n{objecoes}\n\n"
             "Nao invente: campo sem informacao fica vazio. Nao copie telefone, documento, e-mail nem endereco. "
+            "Proximo passo so conta com dia ou hora especificos; 'depois', 'semana que vem' ou 'em breve' sao nenhum. "
             "Linhas [AUDIO] sao transcricoes automaticas e podem ter erros. NOTA e SISTEMA sao registros internos.")
 
 

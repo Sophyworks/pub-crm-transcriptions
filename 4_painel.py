@@ -18,6 +18,14 @@ def mascarar_tudo(v):
     return v
 
 
+def segmento(tipo: str, regras: list) -> str:
+    """Agrupa o tipo de cliente (texto livre) nos segmentos do config. Vale a primeira regra que bater."""
+    texto = (tipo or "").lower().strip()
+    if not texto:
+        return "Não informado"
+    return next((s["nome"] for s in regras if any(p in texto + " " for p in s["palavras"])), "Outros")
+
+
 def leads_reais(cfg, com_nomes):
     import jsonschema
 
@@ -57,6 +65,8 @@ def main() -> None:
         aviso = "Uso interno: contém nomes de clientes." if a.com_nomes else "Nomes trocados. Revise os textos antes de mostrar a alguém."
     if not leads:
         raise SystemExit("Nenhuma ficha encontrada. Rode o passo 3 primeiro.")
+    for lead in leads:
+        lead["segmento"] = segmento(lead["ficha"]["tipo_cliente"], cfg.get("segmentos", []))
     dados = json.dumps({"aviso": aviso, "etapas": cfg["etapas"], "objecoes": cfg["objecoes"], "leads": leads},
                        ensure_ascii=False).replace("</", "<\\/")
     with open("painel_modelo.html", encoding="utf-8") as f:

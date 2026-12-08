@@ -4,6 +4,17 @@
   "dias_meta": 45,
   "funis": ["Funil de Vendas"],
   "crm_url": "https://app.gohighlevel.com",
+  "segmentos": [
+    {"nome": "Marca própria", "palavras": ["marca própria", "envasa", "private"]},
+    {"nome": "Licitação e serviços", "palavras": ["licita", "serviço", "terceiriza"]},
+    {"nome": "Distribuidor e atacado", "palavras": ["distribui", "atacad", "mercantil"]},
+    {"nome": "Estética e lava-jato", "palavras": ["estética", "lava"]},
+    {"nome": "Autopeças e automotivo", "palavras": ["autopeça", "automotiv", "peças"]},
+    {"nome": "Limpeza e descartáveis", "palavras": ["limpeza", "descart", "embalag"]},
+    {"nome": "Mercado, bar e restaurante", "palavras": ["mercado", "bar ", "restaurante", "alimento"]},
+    {"nome": "Revendedor e iniciante", "palavras": ["revend", "inician", "pessoa física"]},
+    {"nome": "Outras lojas", "palavras": ["loja", "comércio"]}
+  ],
   "etapas": [
     {"id": "respondeu", "nome": "Respondeu", "regra": "o cliente respondeu ao menos uma vez"},
     {"id": "qualificado", "nome": "Qualificado", "regra": "sabemos o que ele vende, quanto compra e quem decide"},
