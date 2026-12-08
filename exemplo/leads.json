@@ -1,0 +1,4242 @@
+[
+ {
+  "nome": "Cliente 001",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "momento",
+    "subtema": "sem caixa",
+    "pergunta_do_cliente": "Agora o caixa está apertado.",
+    "resposta_dada": "Insistiu para fechar hoje.",
+    "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Ofereça pedido pequeno ou prazo.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 002",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "pede amostra",
+    "pergunta_do_cliente": "Tem amostra para eu testar?",
+    "resposta_dada": "Condicionou a um pedido.",
+    "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 003",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "fornecedor",
+    "subtema": "marca que o cliente final pede",
+    "pergunta_do_cliente": "Meu cliente só pede a outra marca.",
+    "resposta_dada": "Falou mal do concorrente.",
+    "resposta_sugerida": "Entre com um item complementar."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Entre com um item complementar.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 004",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "decisor",
+    "subtema": "sócio ou gerente",
+    "pergunta_do_cliente": "Preciso ver com meu sócio.",
+    "resposta_dada": "Aguardou.",
+    "resposta_sugerida": "Peça para falar os três juntos."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Peça para falar os três juntos.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 005",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "momento",
+    "subtema": "sem caixa",
+    "pergunta_do_cliente": "Agora o caixa está apertado.",
+    "resposta_dada": "Insistiu para fechar hoje.",
+    "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Ofereça pedido pequeno ou prazo.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 006",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "momento",
+    "subtema": "estoque cheio",
+    "pergunta_do_cliente": "Estou estocado, só mês que vem.",
+    "resposta_dada": "Disse que ficava à disposição.",
+    "resposta_sugerida": "Marque dia e hora no mês que vem."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Marque dia e hora no mês que vem.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 007",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "fornecedor",
+    "subtema": "marca que o cliente final pede",
+    "pergunta_do_cliente": "Meu cliente só pede a outra marca.",
+    "resposta_dada": "Falou mal do concorrente.",
+    "resposta_sugerida": "Entre com um item complementar."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Entre com um item complementar.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 008",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "dúvida técnica",
+    "pergunta_do_cliente": "Serve para o meu uso?",
+    "resposta_dada": "Enviou o catálogo inteiro.",
+    "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 009",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "momento",
+    "subtema": "volto depois",
+    "pergunta_do_cliente": "Depois eu te chamo.",
+    "resposta_dada": "Respondeu: tudo bem.",
+    "resposta_sugerida": "Pergunte quando e anote."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Pergunte quando e anote.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 010",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "dúvida técnica",
+    "pergunta_do_cliente": "Serve para o meu uso?",
+    "resposta_dada": "Enviou o catálogo inteiro.",
+    "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 011",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "pede amostra",
+    "pergunta_do_cliente": "Tem amostra para eu testar?",
+    "resposta_dada": "Condicionou a um pedido.",
+    "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 012",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "dúvida técnica",
+    "pergunta_do_cliente": "Serve para o meu uso?",
+    "resposta_dada": "Enviou o catálogo inteiro.",
+    "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 013",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sem_retorno",
+    "subtema": "preço não enviado",
+    "pergunta_do_cliente": "Pode me mandar a tabela?",
+    "resposta_dada": "Pediu uma ligação antes.",
+    "resposta_sugerida": "Envie a tabela hoje."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Envie a tabela hoje.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 014",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "preco",
+    "subtema": "sem margem para revender",
+    "pergunta_do_cliente": "Não sobra margem para mim.",
+    "resposta_dada": "Disse que o produto é de qualidade.",
+    "resposta_sugerida": "Monte o preço de revenda junto, com o markup do bairro."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Monte o preço de revenda junto, com o markup do bairro.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 015",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "nenhuma",
+    "subtema": "",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "",
+    "resposta_sugerida": "Siga o próximo passo combinado."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Marcar a reposição.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 016",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sem_retorno",
+    "subtema": "retorno esquecido",
+    "pergunta_do_cliente": "Fiquei esperando vocês.",
+    "resposta_dada": "Retomou meses depois.",
+    "resposta_sugerida": "Defina o dono e a data do retorno."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Defina o dono e a data do retorno.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 017",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "entrega",
+    "subtema": "prazo longo",
+    "pergunta_do_cliente": "Quinze dias é muito tempo.",
+    "resposta_dada": "Prometeu tentar antes.",
+    "resposta_sugerida": "Informe o prazo real e combine retirada."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Informe o prazo real e combine retirada.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 018",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "nenhuma",
+    "subtema": "",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "",
+    "resposta_sugerida": "Siga o próximo passo combinado."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Marcar a reposição.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 019",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "momento",
+    "subtema": "sem caixa",
+    "pergunta_do_cliente": "Agora o caixa está apertado.",
+    "resposta_dada": "Insistiu para fechar hoje.",
+    "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Ofereça pedido pequeno ou prazo.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 020",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "nenhuma",
+    "subtema": "",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "",
+    "resposta_sugerida": "Siga o próximo passo combinado."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Marcar a reposição.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 021",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "decisor",
+    "subtema": "sócio ou gerente",
+    "pergunta_do_cliente": "Preciso ver com meu sócio.",
+    "resposta_dada": "Aguardou.",
+    "resposta_sugerida": "Peça para falar os três juntos."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Peça para falar os três juntos.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 022",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sumiu",
+    "subtema": "nunca respondeu",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "Mandou um bom dia.",
+    "resposta_sugerida": "Tente outro canal ou outro horário."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Tente outro canal ou outro horário.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 023",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "preco",
+    "subtema": "pedido minimo alto",
+    "pergunta_do_cliente": "Esse mínimo é muito para começar.",
+    "resposta_dada": "Explicou a regra da empresa.",
+    "resposta_sugerida": "Ofereça um primeiro pedido menor, com retirada."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Ofereça um primeiro pedido menor, com retirada.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 024",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sem_retorno",
+    "subtema": "retorno esquecido",
+    "pergunta_do_cliente": "Fiquei esperando vocês.",
+    "resposta_dada": "Retomou meses depois.",
+    "resposta_sugerida": "Defina o dono e a data do retorno."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Defina o dono e a data do retorno.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 025",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "momento",
+    "subtema": "estoque cheio",
+    "pergunta_do_cliente": "Estou estocado, só mês que vem.",
+    "resposta_dada": "Disse que ficava à disposição.",
+    "resposta_sugerida": "Marque dia e hora no mês que vem."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Marque dia e hora no mês que vem.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 026",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "fornecedor",
+    "subtema": "contrato ou fidelidade",
+    "pergunta_do_cliente": "Tenho acordo com outro fornecedor.",
+    "resposta_dada": "Encerrou a conversa.",
+    "resposta_sugerida": "Marque retorno para o fim do acordo."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Marque retorno para o fim do acordo.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 027",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sumiu",
+    "subtema": "sumiu depois do preço",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "Perguntou se tinha analisado.",
+    "resposta_sugerida": "Faça uma pergunta de sim ou não sobre um item."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Faça uma pergunta de sim ou não sobre um item.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 028",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sem_retorno",
+    "subtema": "preço não enviado",
+    "pergunta_do_cliente": "Pode me mandar a tabela?",
+    "resposta_dada": "Pediu uma ligação antes.",
+    "resposta_sugerida": "Envie a tabela hoje."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Envie a tabela hoje.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 029",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sem_retorno",
+    "subtema": "retorno esquecido",
+    "pergunta_do_cliente": "Fiquei esperando vocês.",
+    "resposta_dada": "Retomou meses depois.",
+    "resposta_sugerida": "Defina o dono e a data do retorno."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Defina o dono e a data do retorno.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 030",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "entrega",
+    "subtema": "frete caro",
+    "pergunta_do_cliente": "Com o frete não compensa.",
+    "resposta_dada": "Manteve o frete.",
+    "resposta_sugerida": "Componha um pedido que dilua o frete."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Componha um pedido que dilua o frete.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 031",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "pede amostra",
+    "pergunta_do_cliente": "Tem amostra para eu testar?",
+    "resposta_dada": "Condicionou a um pedido.",
+    "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 032",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "fornecedor",
+    "subtema": "contrato ou fidelidade",
+    "pergunta_do_cliente": "Tenho acordo com outro fornecedor.",
+    "resposta_dada": "Encerrou a conversa.",
+    "resposta_sugerida": "Marque retorno para o fim do acordo."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Marque retorno para o fim do acordo.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 033",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "decisor",
+    "subtema": "setor de compras",
+    "pergunta_do_cliente": "Quem decide é o setor de compras.",
+    "resposta_dada": "Mandou o catálogo para o balcão.",
+    "resposta_sugerida": "Peça o contato de compras."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Peça o contato de compras.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 034",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "decisor",
+    "subtema": "sócio ou gerente",
+    "pergunta_do_cliente": "Preciso ver com meu sócio.",
+    "resposta_dada": "Aguardou.",
+    "resposta_sugerida": "Peça para falar os três juntos."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Peça para falar os três juntos.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 035",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "preco",
+    "subtema": "mais caro que o atual",
+    "pergunta_do_cliente": "Esse preço está acima do que eu pago hoje.",
+    "resposta_dada": "Enviou a tabela de novo.",
+    "resposta_sugerida": "Mostre a diferença por unidade vendida e proponha uma caixa para testar."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Mostre a diferença por unidade vendida e proponha uma caixa para testar.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 036",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "dúvida técnica",
+    "pergunta_do_cliente": "Serve para o meu uso?",
+    "resposta_dada": "Enviou o catálogo inteiro.",
+    "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 037",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "decisor",
+    "subtema": "sócio ou gerente",
+    "pergunta_do_cliente": "Preciso ver com meu sócio.",
+    "resposta_dada": "Aguardou.",
+    "resposta_sugerida": "Peça para falar os três juntos."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Peça para falar os três juntos.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 038",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "preco",
+    "subtema": "pedido minimo alto",
+    "pergunta_do_cliente": "Esse mínimo é muito para começar.",
+    "resposta_dada": "Explicou a regra da empresa.",
+    "resposta_sugerida": "Ofereça um primeiro pedido menor, com retirada."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Ofereça um primeiro pedido menor, com retirada.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 039",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "fornecedor",
+    "subtema": "contrato ou fidelidade",
+    "pergunta_do_cliente": "Tenho acordo com outro fornecedor.",
+    "resposta_dada": "Encerrou a conversa.",
+    "resposta_sugerida": "Marque retorno para o fim do acordo."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Marque retorno para o fim do acordo.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 040",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "pede amostra",
+    "pergunta_do_cliente": "Tem amostra para eu testar?",
+    "resposta_dada": "Condicionou a um pedido.",
+    "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 041",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "fornecedor",
+    "subtema": "marca que o cliente final pede",
+    "pergunta_do_cliente": "Meu cliente só pede a outra marca.",
+    "resposta_dada": "Falou mal do concorrente.",
+    "resposta_sugerida": "Entre com um item complementar."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Entre com um item complementar.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 042",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sem_retorno",
+    "subtema": "preço não enviado",
+    "pergunta_do_cliente": "Pode me mandar a tabela?",
+    "resposta_dada": "Pediu uma ligação antes.",
+    "resposta_sugerida": "Envie a tabela hoje."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Envie a tabela hoje.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 043",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "momento",
+    "subtema": "estoque cheio",
+    "pergunta_do_cliente": "Estou estocado, só mês que vem.",
+    "resposta_dada": "Disse que ficava à disposição.",
+    "resposta_sugerida": "Marque dia e hora no mês que vem."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Marque dia e hora no mês que vem.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 044",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "nenhuma",
+    "subtema": "",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "",
+    "resposta_sugerida": "Siga o próximo passo combinado."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Marcar a reposição.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 045",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "decisor",
+    "subtema": "setor de compras",
+    "pergunta_do_cliente": "Quem decide é o setor de compras.",
+    "resposta_dada": "Mandou o catálogo para o balcão.",
+    "resposta_sugerida": "Peça o contato de compras."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Peça o contato de compras.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 046",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "dúvida técnica",
+    "pergunta_do_cliente": "Serve para o meu uso?",
+    "resposta_dada": "Enviou o catálogo inteiro.",
+    "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 047",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "nenhuma",
+    "subtema": "",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "",
+    "resposta_sugerida": "Siga o próximo passo combinado."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Marcar a reposição.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 048",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sem_retorno",
+    "subtema": "preço não enviado",
+    "pergunta_do_cliente": "Pode me mandar a tabela?",
+    "resposta_dada": "Pediu uma ligação antes.",
+    "resposta_sugerida": "Envie a tabela hoje."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Envie a tabela hoje.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 049",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "momento",
+    "subtema": "sem caixa",
+    "pergunta_do_cliente": "Agora o caixa está apertado.",
+    "resposta_dada": "Insistiu para fechar hoje.",
+    "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Ofereça pedido pequeno ou prazo.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 050",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sem_retorno",
+    "subtema": "preço não enviado",
+    "pergunta_do_cliente": "Pode me mandar a tabela?",
+    "resposta_dada": "Pediu uma ligação antes.",
+    "resposta_sugerida": "Envie a tabela hoje."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Envie a tabela hoje.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 051",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "fornecedor",
+    "subtema": "contrato ou fidelidade",
+    "pergunta_do_cliente": "Tenho acordo com outro fornecedor.",
+    "resposta_dada": "Encerrou a conversa.",
+    "resposta_sugerida": "Marque retorno para o fim do acordo."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Marque retorno para o fim do acordo.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 052",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "nenhuma",
+    "subtema": "",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "",
+    "resposta_sugerida": "Siga o próximo passo combinado."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Marcar a reposição.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 053",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sem_retorno",
+    "subtema": "preço não enviado",
+    "pergunta_do_cliente": "Pode me mandar a tabela?",
+    "resposta_dada": "Pediu uma ligação antes.",
+    "resposta_sugerida": "Envie a tabela hoje."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Envie a tabela hoje.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 054",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "nenhuma",
+    "subtema": "",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "",
+    "resposta_sugerida": "Siga o próximo passo combinado."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Marcar a reposição.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 055",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "pede amostra",
+    "pergunta_do_cliente": "Tem amostra para eu testar?",
+    "resposta_dada": "Condicionou a um pedido.",
+    "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 056",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "entrega",
+    "subtema": "prazo longo",
+    "pergunta_do_cliente": "Quinze dias é muito tempo.",
+    "resposta_dada": "Prometeu tentar antes.",
+    "resposta_sugerida": "Informe o prazo real e combine retirada."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Informe o prazo real e combine retirada.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 057",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "nenhuma",
+    "subtema": "",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "",
+    "resposta_sugerida": "Siga o próximo passo combinado."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Marcar a reposição.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 058",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "decisor",
+    "subtema": "sócio ou gerente",
+    "pergunta_do_cliente": "Preciso ver com meu sócio.",
+    "resposta_dada": "Aguardou.",
+    "resposta_sugerida": "Peça para falar os três juntos."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Peça para falar os três juntos.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 059",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sumiu",
+    "subtema": "sumiu depois do preço",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "Perguntou se tinha analisado.",
+    "resposta_sugerida": "Faça uma pergunta de sim ou não sobre um item."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Faça uma pergunta de sim ou não sobre um item.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 060",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "dúvida técnica",
+    "pergunta_do_cliente": "Serve para o meu uso?",
+    "resposta_dada": "Enviou o catálogo inteiro.",
+    "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 061",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "entrega",
+    "subtema": "atraso na entrega",
+    "pergunta_do_cliente": "Já era para ter chegado.",
+    "resposta_dada": "Pediu desculpa.",
+    "resposta_sugerida": "Dê uma data confirmada e resolva a entrega hoje."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Dê uma data confirmada e resolva a entrega hoje.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 062",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "fornecedor",
+    "subtema": "marca que o cliente final pede",
+    "pergunta_do_cliente": "Meu cliente só pede a outra marca.",
+    "resposta_dada": "Falou mal do concorrente.",
+    "resposta_sugerida": "Entre com um item complementar."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Entre com um item complementar.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 063",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "entrega",
+    "subtema": "prazo longo",
+    "pergunta_do_cliente": "Quinze dias é muito tempo.",
+    "resposta_dada": "Prometeu tentar antes.",
+    "resposta_sugerida": "Informe o prazo real e combine retirada."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Informe o prazo real e combine retirada.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 064",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sem_retorno",
+    "subtema": "retorno esquecido",
+    "pergunta_do_cliente": "Fiquei esperando vocês.",
+    "resposta_dada": "Retomou meses depois.",
+    "resposta_sugerida": "Defina o dono e a data do retorno."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Defina o dono e a data do retorno.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 065",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sumiu",
+    "subtema": "sumiu depois do preço",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "Perguntou se tinha analisado.",
+    "resposta_sugerida": "Faça uma pergunta de sim ou não sobre um item."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Faça uma pergunta de sim ou não sobre um item.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 066",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "fornecedor",
+    "subtema": "marca que o cliente final pede",
+    "pergunta_do_cliente": "Meu cliente só pede a outra marca.",
+    "resposta_dada": "Falou mal do concorrente.",
+    "resposta_sugerida": "Entre com um item complementar."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Entre com um item complementar.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 067",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "dúvida técnica",
+    "pergunta_do_cliente": "Serve para o meu uso?",
+    "resposta_dada": "Enviou o catálogo inteiro.",
+    "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 068",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "fornecedor",
+    "subtema": "marca que o cliente final pede",
+    "pergunta_do_cliente": "Meu cliente só pede a outra marca.",
+    "resposta_dada": "Falou mal do concorrente.",
+    "resposta_sugerida": "Entre com um item complementar."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Entre com um item complementar.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 069",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "nenhuma",
+    "subtema": "",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "",
+    "resposta_sugerida": "Siga o próximo passo combinado."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Marcar a reposição.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 070",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "momento",
+    "subtema": "sem caixa",
+    "pergunta_do_cliente": "Agora o caixa está apertado.",
+    "resposta_dada": "Insistiu para fechar hoje.",
+    "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Ofereça pedido pequeno ou prazo.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 071",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "preco",
+    "subtema": "sem margem para revender",
+    "pergunta_do_cliente": "Não sobra margem para mim.",
+    "resposta_dada": "Disse que o produto é de qualidade.",
+    "resposta_sugerida": "Monte o preço de revenda junto, com o markup do bairro."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Monte o preço de revenda junto, com o markup do bairro.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 072",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sem_retorno",
+    "subtema": "preço não enviado",
+    "pergunta_do_cliente": "Pode me mandar a tabela?",
+    "resposta_dada": "Pediu uma ligação antes.",
+    "resposta_sugerida": "Envie a tabela hoje."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Envie a tabela hoje.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 073",
+  "vendedor": "Vendedor 3",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "loja de bairro",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "sumiu",
+    "subtema": "nunca respondeu",
+    "pergunta_do_cliente": "",
+    "resposta_dada": "Mandou um bom dia.",
+    "resposta_sugerida": "Tente outro canal ou outro horário."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Tente outro canal ou outro horário.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 074",
+  "vendedor": "Vendedor 2",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "momento",
+    "subtema": "sem caixa",
+    "pergunta_do_cliente": "Agora o caixa está apertado.",
+    "resposta_dada": "Insistiu para fechar hoje.",
+    "resposta_sugerida": "Ofereça pedido pequeno ou prazo."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Ofereça pedido pequeno ou prazo.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 075",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "mercado",
+   "etapas": {
+    "respondeu": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "entrega",
+    "subtema": "frete caro",
+    "pergunta_do_cliente": "Com o frete não compensa.",
+    "resposta_dada": "Manteve o frete.",
+    "resposta_sugerida": "Componha um pedido que dilua o frete."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Componha um pedido que dilua o frete.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 076",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "entrega",
+    "subtema": "atraso na entrega",
+    "pergunta_do_cliente": "Já era para ter chegado.",
+    "resposta_dada": "Pediu desculpa.",
+    "resposta_sugerida": "Dê uma data confirmada e resolva a entrega hoje."
+   },
+   "proximo_passo_com_data": true,
+   "proxima_acao": "Dê uma data confirmada e resolva a entrega hoje.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 077",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "entrega",
+    "subtema": "frete caro",
+    "pergunta_do_cliente": "Com o frete não compensa.",
+    "resposta_dada": "Manteve o frete.",
+    "resposta_sugerida": "Componha um pedido que dilua o frete."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Componha um pedido que dilua o frete.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 078",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "pede amostra",
+    "pergunta_do_cliente": "Tem amostra para eu testar?",
+    "resposta_dada": "Condicionou a um pedido.",
+    "resposta_sugerida": "Mande uma amostra com data para ouvir o resultado."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Mande uma amostra com data para ouvir o resultado.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 079",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "revendedor",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "confianca",
+    "subtema": "dúvida técnica",
+    "pergunta_do_cliente": "Serve para o meu uso?",
+    "resposta_dada": "Enviou o catálogo inteiro.",
+    "resposta_sugerida": "Responda a dúvida e envie só a ficha do item."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Responda a dúvida e envie só a ficha do item.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ },
+ {
+  "nome": "Cliente 080",
+  "vendedor": "Vendedor 1",
+  "link": "",
+  "ficha": {
+   "tipo_contato": "lead",
+   "tipo_cliente": "bar e restaurante",
+   "etapas": {
+    "respondeu": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "qualificado": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "cotacao": {
+     "alcancada": true,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido1": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "recompra": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    },
+    "pedido2": {
+     "alcancada": false,
+     "data": "",
+     "evidencia": ""
+    }
+   },
+   "objecao": {
+    "categoria": "decisor",
+    "subtema": "sócio ou gerente",
+    "pergunta_do_cliente": "Preciso ver com meu sócio.",
+    "resposta_dada": "Aguardou.",
+    "resposta_sugerida": "Peça para falar os três juntos."
+   },
+   "proximo_passo_com_data": false,
+   "proxima_acao": "Peça para falar os três juntos.",
+   "acerto": "Respondeu no mesmo dia.",
+   "erro": "Não marcou o próximo passo.",
+   "resumo": "Exemplo inventado para demonstrar o painel."
+  }
+ }
+]

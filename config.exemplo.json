@@ -1,0 +1,43 @@
+{
+  "negocio": "Distribuidora que vende no atacado para lojas e revendedores.",
+  "meta": "1o pedido e 2o pedido em ate 45 dias do primeiro contato",
+  "dias_meta": 45,
+  "funis": ["Funil de Vendas"],
+  "crm_url": "https://app.gohighlevel.com",
+  "etapas": [
+    {"id": "respondeu", "nome": "Respondeu", "regra": "o cliente respondeu ao menos uma vez"},
+    {"id": "qualificado", "nome": "Qualificado", "regra": "sabemos o que ele vende, quanto compra e quem decide"},
+    {"id": "cotacao", "nome": "Recebeu preço", "regra": "orcamento, tabela ou condicao enviados"},
+    {"id": "pedido1", "nome": "1º pedido", "regra": "pedido fechado"},
+    {"id": "recompra", "nome": "Reposição marcada", "regra": "combinada a proxima compra"},
+    {"id": "pedido2", "nome": "2º pedido", "regra": "novo pedido depois do primeiro"}
+  ],
+  "objecoes": [
+    {"id": "preco", "nome": "Preço", "descricao": "Acha caro ou compara com outro fornecedor.",
+     "subtemas": ["mais caro que o atual", "pedido minimo alto", "sem margem para revender"],
+     "como_responder": "Compare o custo por uso ou a margem na revenda e ofereça um pedido menor para testar."},
+    {"id": "fornecedor", "nome": "Já tem fornecedor", "descricao": "Está satisfeito ou preso a outra marca.",
+     "subtemas": ["marca que o cliente final pede", "contrato ou fidelidade"],
+     "como_responder": "Não peça para trocar. Ofereça um item que o fornecedor atual não cobre."},
+    {"id": "momento", "nome": "Agora não", "descricao": "Estoque cheio, caixa curto ou época fraca.",
+     "subtemas": ["estoque cheio", "sem caixa", "volto depois"],
+     "como_responder": "Pergunte o que precisa mudar e marque dia e hora para voltar."},
+    {"id": "decisor", "nome": "Depende de outra pessoa", "descricao": "Quem fala não decide.",
+     "subtemas": ["sócio ou gerente", "setor de compras"],
+     "como_responder": "Peça uma conversa com quem decide e leve um resumo de uma página."},
+    {"id": "entrega", "nome": "Entrega e frete", "descricao": "Prazo longo, frete caro ou atraso.",
+     "subtemas": ["prazo longo", "frete caro", "atraso na entrega"],
+     "como_responder": "Diga o prazo real antes do pagamento e combine retirada ou pedido que feche a rota."},
+    {"id": "confianca", "nome": "Não conhece o produto", "descricao": "Quer testar ou tem dúvida técnica.",
+     "subtemas": ["pede amostra", "dúvida técnica"],
+     "como_responder": "Envie ficha técnica e proponha um teste pequeno com data para ouvir o resultado."},
+    {"id": "sumiu", "nome": "Cliente sumiu", "descricao": "Parou de responder sem dizer o motivo.",
+     "subtemas": ["sumiu depois do preço", "nunca respondeu"],
+     "como_responder": "Mande uma pergunta curta de sim ou não sobre algo que ele disse."},
+    {"id": "sem_retorno", "nome": "Nós não voltamos", "descricao": "O vendedor ficou devendo uma resposta.",
+     "subtemas": ["preço não enviado", "retorno esquecido"],
+     "como_responder": "Responda hoje o que foi pedido e deixe o próximo passo marcado."},
+    {"id": "nenhuma", "nome": "Sem trava", "descricao": "Comprou ou a conversa acabou de começar.",
+     "subtemas": [], "como_responder": "Siga o próximo passo combinado."}
+  ]
+}

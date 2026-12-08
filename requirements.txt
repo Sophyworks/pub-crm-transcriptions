@@ -1,0 +1,6 @@
+requests
+python-dotenv
+anthropic
+jsonschema
+faster-whisper
+av>=12,<14

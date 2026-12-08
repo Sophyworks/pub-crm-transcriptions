@@ -1,0 +1,17 @@
+# Tudo que e dado real fica aqui e NUNCA vai para o git
+dados/
+config.json
+.env
+.venv/
+__pycache__/
+.DS_Store
+*.ogg
+*.oga
+*.opus
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.csv
+*.pdf
+*.log
